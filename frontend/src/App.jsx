@@ -7,14 +7,14 @@ import Wishlist from "./pages/Wishlist";
 import Chats from "./pages/Chats";
 import MyListing from "./pages/MyListing";
 import ProductDetail from "./pages/ProductDetail";
-import Signup from "./pages/auth/Signup";
-import Signin from "./pages/auth/Signin";
+import Signup from "./pages/Auth/Signup";
+import Signin from "./pages/Auth/Signin";
 import UsersRequests from "./pages/Admin/UsersRequests";
 import { AuthProvider } from "./context/AuthContext";
 import ProtectedRoute from "./components/ProtectedRoute";
 import "react-toastify/dist/ReactToastify.css";
 import MyProfile from "./pages/MyProfile";
-import Signout from "./pages/auth/Signout";
+import Signout from "./pages/Auth/Signout";
 import { Provider } from "react-redux";
 import { store } from "./redux/stores/store";
 
